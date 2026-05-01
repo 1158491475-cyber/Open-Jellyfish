@@ -1,0 +1,12 @@
+{
+    "total_apps": 1,
+    "last_global_update": "2026-04-30 19:32:11",
+    "registered_apps": {
+        "微信": {
+            "last_seen": "2026-04-30 19:32:11",
+            "icon_assets": 21,
+            "status": "Ready",
+            "path": "./微信/"
+        }
+    }
+}

@@ -1,0 +1,12 @@
+requests>=2.31.0
+lark-oapi>=1.1.0
+chromadb>=0.4.22
+uiautomation>=2.0.18
+opencv-python>=4.8.1
+numpy<2.0.0
+PyAutoGUI>=0.9.54
+paddlepaddle==2.6.2
+paddleocr>=2.8.1
+shapely
+pyclipper
+psutil>=5.9.0
